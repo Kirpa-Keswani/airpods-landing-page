@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apple AirPods — Premium wireless earbuds with Active Noise Cancellation, Spatial Audio, and seamless Apple device connectivity.">
+  <title>AirPods — Apple</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <i class="fa-brands fa-apple preloader-logo"></i>
+      <div class="preloader-bar">
+        <div class="preloader-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav-logo">
+        <i class="fa-brands fa-apple"></i>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#specifications" class="nav-link">Specifications</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="hero-bg"></div>
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow">New Generation</p>
+          <h1 class="hero-title">AirPods Pro</h1>
+          <p class="hero-description">
+            Immerse yourself in sound. Adaptive Audio, Active Noise Cancellation,
+            and all-day comfort — engineered for the way you live.
+          </p>
+          <div class="hero-buttons">
+            <a href="#pricing" class="btn btn-primary btn-ripple">
+              <span>Buy Now</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#features" class="btn btn-secondary">
+              <span>Learn More</span>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="30">0</span>
+              <span class="stat-label">Hours Battery</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="2">0</span>
+              <span class="stat-label">× Faster Chip</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="98">0</span>
+              <span class="stat-suffix">%</span>
+              <span class="stat-label">Customer Satisfaction</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image-wrapper reveal reveal-delay">
+          <div class="hero-glow"></div>
+          <img
+            src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=800&q=80"
+            alt="Apple AirPods Pro wireless earbuds"
+            class="hero-image floating"
+            loading="eager"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Designed for Every Moment</h2>
+          <p class="section-subtitle">Experience audio redefined with cutting-edge technology and iconic Apple design.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <i class="fa-solid fa-volume-xmark"></i>
+            </div>
+            <h3>Active Noise Cancellation</h3>
+            <p>Block out the world with up to 2× more noise cancellation than the previous generation.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay">
+            <div class="feature-icon">
+              <i class="fa-solid fa-headphones"></i>
+            </div>
+            <h3>Spatial Audio</h3>
+            <p>Dynamic head tracking places sound all around you for a theater-like listening experience.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon">
+              <i class="fa-solid fa-battery-full"></i>
+            </div>
+            <h3>Long Battery Life</h3>
+            <p>Up to 6 hours of listening time on a single charge, with 30 hours total with the case.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <h3>Fast Charging</h3>
+            <p>5 minutes of charging gives you up to 1 hour of listening. MagSafe and wireless charging supported.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay">
+            <div class="feature-icon">
+              <i class="fa-solid fa-microphone"></i>
+            </div>
+            <h3>Crystal Clear Calls</h3>
+            <p>Voice Isolation and wind noise reduction ensure you're heard clearly in any environment.</p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon">
+              <i class="fa-solid fa-link"></i>
+            </div>
+            <h3>Seamless Apple Device Connectivity</h3>
+            <p>Instant pairing with iPhone, iPad, Mac, and Apple Watch. Automatic device switching included.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specifications Section -->
+    <section class="specifications section" id="specifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Technical Specifications</h2>
+          <p class="section-subtitle">Every detail, meticulously engineered.</p>
+        </div>
+
+        <div class="specs-wrapper reveal">
+          <div class="specs-card">
+            <div class="specs-group">
+              <h3><i class="fa-solid fa-microchip"></i> Audio &amp; Performance</h3>
+              <table class="specs-table">
+                <tbody>
+                  <tr>
+                    <td>Chip</td>
+                    <td>Apple H2 chip</td>
+                  </tr>
+                  <tr>
+                    <td>Driver</td>
+                    <td>Custom high-excursion Apple driver</td>
+                  </tr>
+                  <tr>
+                    <td>Frequency Response</td>
+                    <td>20 Hz – 20,000 Hz</td>
+                  </tr>
+                  <tr>
+                    <td>Spatial Audio</td>
+                    <td>Dynamic head tracking with gyroscope &amp; accelerometer</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="specs-group">
+              <h3><i class="fa-solid fa-battery-half"></i> Battery &amp; Charging</h3>
+              <table class="specs-table">
+                <tbody>
+                  <tr>
+                    <td>Listening Time</td>
+                    <td>Up to 6 hours (ANC on)</td>
+                  </tr>
+                  <tr>
+                    <td>Total with Case</td>
+                    <td>Up to 30 hours</td>
+                  </tr>
+                  <tr>
+                    <td>Fast Charge</td>
+                    <td>5 min = up to 1 hour</td>
+                  </tr>
+                  <tr>
+                    <td>Charging</td>
+                    <td>Lightning, MagSafe, Qi wireless</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="specs-group">
+              <h3><i class="fa-solid fa-shield-halved"></i> Build &amp; Connectivity</h3>
+              <table class="specs-table">
+                <tbody>
+                  <tr>
+                    <td>Weight (each)</td>
+                    <td>5.3 g</td>
+                  </tr>
+                  <tr>
+                    <td>Water Resistance</td>
+                    <td>IPX4 sweat and water resistant</td>
+                  </tr>
+                  <tr>
+                    <td>Bluetooth</td>
+                    <td>Bluetooth 5.3</td>
+                  </tr>
+                  <tr>
+                    <td>Case Dimensions</td>
+                    <td>45.2 × 60.6 × 21.7 mm</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Gallery</h2>
+          <p class="section-subtitle">Iconic design. Unmistakably Apple.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item reveal zoom-in">
+            <img src="https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?w=600&q=80" alt="AirPods in charging case" loading="lazy">
+            <div class="gallery-overlay">
+              <span>Charging Case</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal reveal-delay zoom-in">
+            <img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=600&q=80" alt="AirPods close-up detail" loading="lazy">
+            <div class="gallery-overlay">
+              <span>Premium Finish</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal reveal-delay-2 zoom-in">
+            <img src="https://images.unsplash.com/photo-1605457212772-7e5afd088069?w=600&q=80" alt="AirPods lifestyle" loading="lazy">
+            <div class="gallery-overlay">
+              <span>Everyday Carry</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal zoom-in">
+            <img src="https://images.unsplash.com/photo-1606741965326-cb990ae01bb2?w=600&q=80" alt="AirPods with iPhone" loading="lazy">
+            <div class="gallery-overlay">
+              <span>Seamless Integration</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal reveal-delay zoom-in">
+            <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&q=80" alt="AirPods in use" loading="lazy">
+            <div class="gallery-overlay">
+              <span>All-Day Comfort</span>
+            </div>
+          </div>
+          <div class="gallery-item reveal reveal-delay-2 zoom-in">
+            <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=600&q=80" alt="AirPods Pro hero shot" loading="lazy">
+            <div class="gallery-overlay">
+              <span>Pro Performance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">What People Are Saying</h2>
+          <p class="section-subtitle">Trusted by millions worldwide.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"The noise cancellation is incredible. I use these on my daily commute and it's like the world disappears. Best purchase I've made this year."</p>
+            <div class="review-author">
+              <div class="review-avatar">SM</div>
+              <div>
+                <strong>Sarah Mitchell</strong>
+                <span>Verified Buyer</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal reveal-delay">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">"Spatial Audio is a game changer for movies and music. The fit is comfortable for hours, and switching between my iPhone and Mac is seamless."</p>
+            <div class="review-author">
+              <div class="review-avatar">JC</div>
+              <div>
+                <strong>James Chen</strong>
+                <span>Verified Buyer</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal reveal-delay-2">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <p class="review-text">"Crystal clear calls even in windy conditions. Battery lasts all day with the case. Apple nailed it again — worth every penny."</p>
+            <div class="review-author">
+              <div class="review-avatar">ER</div>
+              <div>
+                <strong>Emily Rodriguez</strong>
+                <span>Verified Buyer</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing section" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Choose Your AirPods</h2>
+          <p class="section-subtitle">Premium sound. Unbeatable value.</p>
+        </div>
+
+        <div class="pricing-card reveal">
+          <div class="pricing-badge">Limited Offer</div>
+          <div class="pricing-image">
+            <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=400&q=80" alt="AirPods Pro" loading="lazy">
+          </div>
+          <div class="pricing-content">
+            <h3>AirPods Pro (2nd Generation)</h3>
+            <p class="pricing-desc">Active Noise Cancellation, Adaptive Transparency, Personalized Spatial Audio, MagSafe Charging Case</p>
+            <div class="pricing-amount">
+              <span class="price-current">$199</span>
+              <span class="price-original">$249</span>
+              <span class="price-discount">Save 20%</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check"></i> Free shipping</li>
+              <li><i class="fa-solid fa-check"></i> 1-year Apple warranty</li>
+              <li><i class="fa-solid fa-check"></i> 14-day return policy</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-ripple btn-large">
+              <span>Shop Now</span>
+              <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Everything you need to know.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Are AirPods Pro compatible with Android devices?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, AirPods Pro work with any Bluetooth-enabled device. However, features like seamless switching, Spatial Audio, and Siri integration are optimized for Apple devices.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How do I customize the fit of my AirPods Pro?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>AirPods Pro come with four silicone tip sizes (XS, S, M, L). Use the Ear Tip Fit Test on your iPhone to find the best seal for optimal sound and noise cancellation.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can I use only one AirPod at a time?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Absolutely. You can use either the left or right AirPod independently for calls, podcasts, or music. Automatic ear detection pauses audio when you remove an AirPod.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Are AirPods Pro sweat and water resistant?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>AirPods Pro and the charging case are rated IPX4, meaning they're resistant to sweat and water splashes. They're ideal for workouts but not designed for swimming.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What's included in the box?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>AirPods Pro (2nd generation), MagSafe Charging Case, silicone tips (XS, S, M, L), USB-C to Lightning cable, and documentation. No power adapter included.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-subtitle">Have questions? We'd love to hear from you.</p>
+        </div>
+
+        <div class="contact-wrapper reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-ripple btn-large">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <p class="form-success" id="formSuccess" hidden>Thank you! Your message has been sent successfully.</p>
+          </form>
+
+          <div class="contact-info">
+            <div class="contact-info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Visit Us</strong>
+                <p>1 Apple Park Way, Cupertino, CA 95014</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <strong>Call Us</strong>
+                <p>1-800-MY-APPLE</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <strong>Email Us</strong>
+                <p>support@apple.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <i class="fa-brands fa-apple"></i>
+          </a>
+          <p>Premium wireless audio, designed by Apple. Experience sound like never before.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#specifications">Specifications</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fa-solid fa-phone"></i> 1-800-MY-APPLE</li>
+            <li><i class="fa-solid fa-envelope"></i> support@apple.com</li>
+            <li><i class="fa-solid fa-location-dot"></i> Cupertino, CA</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Apple Inc. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Legal</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
